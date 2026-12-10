@@ -110,7 +110,7 @@ pair_coeff * * mirap-m-omat.txt Fe O
 
 Please cite the datasets of the models you use:
 
-1. OMat24 (and sAlex): L. Barros-Luque et al., *Nat. Comput. Sci.* **6**, 642 (2026).
+1. OMat24 (and sAlex): L. Barroso-Luque et al., *Nat. Comput. Sci.* **6**, 642 (2026).
    [doi:10.1038/s43588-026-00996-w](https://doi.org/10.1038/s43588-026-00996-w)
 2. MPtrj: B. Deng et al., *Nat. Mach. Intell.* **5**, 1031 (2023).
    [doi:10.1038/s42256-023-00716-3](https://doi.org/10.1038/s42256-023-00716-3)
