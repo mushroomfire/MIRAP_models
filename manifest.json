@@ -12,7 +12,11 @@
   "txt_bytes": 2352932,
   "txt_sha256": "f1d50254711f09ad85151511e3ca12ff876eb2ac1083f048818dc2cfae15d09e",
   "txt_raw_bytes": 38023831,
-  "txt_raw_sha256": "e7066232563f80635d734e1b7fb2162e322ca2e7715ef84610220edacddbba45"
+  "txt_raw_sha256": "e7066232563f80635d734e1b7fb2162e322ca2e7715ef84610220edacddbba45",
+  "npz": "mirap-s-omat.npz",
+  "npz_bytes": 1326674,
+  "npz_sha256": "55f777eb516611910cbb51e860820c17e4c4809dffe6ade13a82e18a1cf92067",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-m-omat.pt",
@@ -27,7 +31,11 @@
   "txt_bytes": 9444756,
   "txt_sha256": "6aea5271596cdab093ead5ac9ce736cb0190331c82c33406ae1de156b44ae72a",
   "txt_raw_bytes": 74211987,
-  "txt_raw_sha256": "9bf259e50bbcb3e5a69098a05dbe701707fa6c35e00bc19a4e15044d76b69fec"
+  "txt_raw_sha256": "9bf259e50bbcb3e5a69098a05dbe701707fa6c35e00bc19a4e15044d76b69fec",
+  "npz": "mirap-m-omat.npz",
+  "npz_bytes": 5944278,
+  "npz_sha256": "ee51f916049ced11131843d4f28a5c379bf90efb5abb69cb5eac74fa7184cdc5",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-l-omat.pt",
@@ -42,7 +50,11 @@
   "txt_bytes": 30125428,
   "txt_sha256": "82bb012b27ffc4c29eed12447aff8397db9d7613e5c8102d478f9506a62acdf2",
   "txt_raw_bytes": 152241135,
-  "txt_raw_sha256": "24fe4395257afd8bb9110a3b582dc48ff9f9c1c35a10ef363a7a0ab4dda2f14e"
+  "txt_raw_sha256": "24fe4395257afd8bb9110a3b582dc48ff9f9c1c35a10ef363a7a0ab4dda2f14e",
+  "npz": "mirap-l-omat.npz",
+  "npz_bytes": 20166934,
+  "npz_sha256": "5ed2df09ad93fee5ee2e3ae08e8ca584619e5962b6bee5ffd3644ef9f06b218c",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-xl-omat.pt",
@@ -57,7 +69,11 @@
   "txt_bytes": 47365332,
   "txt_sha256": "e892f8f2ea32fc57a8d46047f0dde5d04bca1d88d3def67fc3b9ddbdf3835beb",
   "txt_raw_bytes": 315802765,
-  "txt_raw_sha256": "bf89bbe4011da00714e93dfb4c2248092d4356c19ab3229663d117397d11b32a"
+  "txt_raw_sha256": "bf89bbe4011da00714e93dfb4c2248092d4356c19ab3229663d117397d11b32a",
+  "npz": "mirap-xl-omat.npz",
+  "npz_bytes": 32014192,
+  "npz_sha256": "069ba400530f29e4865689dbc92e9b89f804e59dad82cff43a9734f7926fba97",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-x-omat.pt",
@@ -67,7 +83,13 @@
   "elements": 89,
   "composition_experts": 8,
   "bytes": 26700901,
-  "sha256": "0cefa7fa2399797f3adeda0f1786f72d1556147cfdafb64a5e5aa350a44a1ac4"
+  "sha256": "0cefa7fa2399797f3adeda0f1786f72d1556147cfdafb64a5e5aa350a44a1ac4",
+  "txt": "mirap-x-omat.txt.xz",
+  "txt_bytes": 48659744,
+  "txt_sha256": "69281d5e0a2a1d04374dbe4edf724587f92c07f0c3153f8a6e448e7b97670424",
+  "txt_raw_bytes": 295703735,
+  "txt_raw_sha256": "d2b0d70f9712f75384d8ddb4a47ee6266d124d6a9f8bea02627901efc69c58db",
+  "txt_release": "v1.1"
  },
  {
   "file": "mirap-s-oam.pt",
@@ -82,7 +104,11 @@
   "txt_bytes": 2352144,
   "txt_sha256": "9f7ed887ed2b5172271accc2118c1c8c2c58af2aad76479c54b585e3c12926cc",
   "txt_raw_bytes": 38023711,
-  "txt_raw_sha256": "0a19daa50573ca7ccecd0b9abc77cb7d51443fe7a7aaf5dc2bd3ff0dc71cd416"
+  "txt_raw_sha256": "0a19daa50573ca7ccecd0b9abc77cb7d51443fe7a7aaf5dc2bd3ff0dc71cd416",
+  "npz": "mirap-s-oam.npz",
+  "npz_bytes": 1326674,
+  "npz_sha256": "5541e68804a3fa8e34339ea7e6d73f77146926a572c997d1a0167cf0d6c19e91",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-m-oam.pt",
@@ -97,7 +123,11 @@
   "txt_bytes": 9446432,
   "txt_sha256": "c272236fa9a503d2075b0181414b1d038d688e17700dbe28c990b1b35a379d67",
   "txt_raw_bytes": 74212321,
-  "txt_raw_sha256": "8b3dbaec80ae00cc157791c99e6a9f78817cad2141dfa0c57783e8c725af5fba"
+  "txt_raw_sha256": "8b3dbaec80ae00cc157791c99e6a9f78817cad2141dfa0c57783e8c725af5fba",
+  "npz": "mirap-m-oam.npz",
+  "npz_bytes": 5944278,
+  "npz_sha256": "6fdf915d42bd076cc1fecaa81dba1b84ccedc0033db24b9d4826d85b7db62d17",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-l-oam.pt",
@@ -112,7 +142,11 @@
   "txt_bytes": 30130616,
   "txt_sha256": "dd203c74974b5e8b99008eb0ee330c703a56c794f1f6cc1ffbac728ce7f9a99c",
   "txt_raw_bytes": 152242546,
-  "txt_raw_sha256": "e4c3d5e62fdd65e258636b00952dc67dadbf57fbaedfde0be66ced4752269659"
+  "txt_raw_sha256": "e4c3d5e62fdd65e258636b00952dc67dadbf57fbaedfde0be66ced4752269659",
+  "npz": "mirap-l-oam.npz",
+  "npz_bytes": 20166934,
+  "npz_sha256": "278e3f111a29e597ec10a2ce8004b02c0f49709012c2359f6bdeca4e312cd443",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-xl-oam.pt",
@@ -127,7 +161,11 @@
   "txt_bytes": 47361528,
   "txt_sha256": "419a36b1cf4f01b2cbbb8f831c1eb59d8bf8ed47cb1d66007b7a883530078a02",
   "txt_raw_bytes": 315803005,
-  "txt_raw_sha256": "a60ad00ebf44109ce90a68d57f4d2d0e3bbbef78a7331f25c8091ee27c18ccd1"
+  "txt_raw_sha256": "a60ad00ebf44109ce90a68d57f4d2d0e3bbbef78a7331f25c8091ee27c18ccd1",
+  "npz": "mirap-xl-oam.npz",
+  "npz_bytes": 32014192,
+  "npz_sha256": "b959cd51695ce298c79cc547ce2ec853af4744b36e43f4b5d691a696165ad4ee",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-x-oam.pt",
@@ -137,7 +175,13 @@
   "elements": 89,
   "composition_experts": 8,
   "bytes": 26700679,
-  "sha256": "ecae28d650fd23d4f0758be389d69ee3ca02150b1e75c706429a74ee90312d1c"
+  "sha256": "ecae28d650fd23d4f0758be389d69ee3ca02150b1e75c706429a74ee90312d1c",
+  "txt": "mirap-x-oam.txt.xz",
+  "txt_bytes": 48669380,
+  "txt_sha256": "df93302b5a09e153d1718229fb1f371ce2242c051569c2166863d7993f61cc58",
+  "txt_raw_bytes": 295705179,
+  "txt_raw_sha256": "39a21ef234acbf2449f2a9c93a1261aef2d6d2604968ddf623e19e6594a57e6f",
+  "txt_release": "v1.1"
  },
  {
   "file": "mirap-s-mptrj.pt",
@@ -207,7 +251,13 @@
   "elements": 89,
   "composition_experts": 8,
   "bytes": 26900935,
-  "sha256": "f983ae1b1d6aef7567c9029060fe3e7cb8ad1a2afe88f65ae33e3ba676dfc0e5"
+  "sha256": "f983ae1b1d6aef7567c9029060fe3e7cb8ad1a2afe88f65ae33e3ba676dfc0e5",
+  "txt": "mirap-x-mptrj.txt.xz",
+  "txt_bytes": 49979668,
+  "txt_sha256": "edd70a613a681ae90d00cc764792635e3b2ebf239ec42c909e6970eb57c15d9f",
+  "txt_raw_bytes": 297281095,
+  "txt_raw_sha256": "675352ff330108c1b7ddaadc56e6a0962d87a19ee72624b6e5ca34b556c548e3",
+  "txt_release": "v1.1"
  },
  {
   "file": "mirap-s-matpes-pbe.pt",
@@ -222,7 +272,11 @@
   "txt_bytes": 2353852,
   "txt_sha256": "2c318e4de93806c0039ae89a1eccc950669d4d8eca3d81d9d77e4262078c7794",
   "txt_raw_bytes": 38046443,
-  "txt_raw_sha256": "00b6624eb4b229850541ff2353f777aa4c561c0073a63ea5057f5cd482dfe5d3"
+  "txt_raw_sha256": "00b6624eb4b229850541ff2353f777aa4c561c0073a63ea5057f5cd482dfe5d3",
+  "npz": "mirap-s-matpes-pbe.npz",
+  "npz_bytes": 1326674,
+  "npz_sha256": "6642c540024d283c16d60e066642d459bca3f31406ca53df95d4d1f7742b7c8c",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-m-matpes-pbe.pt",
@@ -237,7 +291,11 @@
   "txt_bytes": 9434208,
   "txt_sha256": "054dd6769f5ee9cb2f5dd0a32de609320370a4e11da5127f259f491a45ab89aa",
   "txt_raw_bytes": 74117177,
-  "txt_raw_sha256": "6d7347dfd8d0a41848abbe9ccf09ca527f91ba46e97e4c3bab9b981a4b3d8373"
+  "txt_raw_sha256": "6d7347dfd8d0a41848abbe9ccf09ca527f91ba46e97e4c3bab9b981a4b3d8373",
+  "npz": "mirap-m-matpes-pbe.npz",
+  "npz_bytes": 5944278,
+  "npz_sha256": "007c01cb49abe85540707e4bbb23cb654a041bbfc28492c8e0ca5b686afe1ec4",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-l-matpes-pbe.pt",
@@ -252,7 +310,11 @@
   "txt_bytes": 30247052,
   "txt_sha256": "68274a909ffd71a3d559521430f1cde6b520fd7e5bfa07f134085585abfb93c8",
   "txt_raw_bytes": 152288796,
-  "txt_raw_sha256": "fc51dac68f0ab43c2faecbb554e27c1fa5855e1e3d3a149517d38ec63261a88d"
+  "txt_raw_sha256": "fc51dac68f0ab43c2faecbb554e27c1fa5855e1e3d3a149517d38ec63261a88d",
+  "npz": "mirap-l-matpes-pbe.npz",
+  "npz_bytes": 20166934,
+  "npz_sha256": "87a950deb5436ce1c033d28bb8182c08931a71f40763f3b1b9cb61a5045c7a63",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-xl-matpes-pbe.pt",
@@ -267,7 +329,11 @@
   "txt_bytes": 49944380,
   "txt_sha256": "c51ba701785da2e0898d38f69f954143e936eb61da033de2ac993be28178b166",
   "txt_raw_bytes": 322352835,
-  "txt_raw_sha256": "c44c8764e14c0b9be71b97ea765b2cc1c0506b354018b732019c7439822aea38"
+  "txt_raw_sha256": "c44c8764e14c0b9be71b97ea765b2cc1c0506b354018b732019c7439822aea38",
+  "npz": "mirap-xl-matpes-pbe.npz",
+  "npz_bytes": 33759624,
+  "npz_sha256": "3ab28691bbb64fcee737b0bba0ee8e6b4afacbcd2c1a4453f08e488ae70c7ebb",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-x-matpes-pbe.pt",
@@ -277,7 +343,13 @@
   "elements": 89,
   "composition_experts": 8,
   "bytes": 26873058,
-  "sha256": "44f20b96ad2b4883d6653a401cef0819a6f559d993b2f62f060ee8b994d30852"
+  "sha256": "44f20b96ad2b4883d6653a401cef0819a6f559d993b2f62f060ee8b994d30852",
+  "txt": "mirap-x-matpes-pbe.txt.xz",
+  "txt_bytes": 49844388,
+  "txt_sha256": "7c0c8077dbd453ccafb85e000d072ba86498d10950fcef45201401ba9d11c02c",
+  "txt_raw_bytes": 296701016,
+  "txt_raw_sha256": "859c39aa610b3d5687145b48753cf52a24a30b7bcc84edeccb57aa064f139a61",
+  "txt_release": "v1.1"
  },
  {
   "file": "mirap-s-matpes-r2scan.pt",
@@ -292,7 +364,11 @@
   "txt_bytes": 2352844,
   "txt_sha256": "b08de485508ad423a74fc8cc33359f36f21c2b7c29b361c1670f92727609cbd7",
   "txt_raw_bytes": 38027245,
-  "txt_raw_sha256": "0609ade040fd8c3db2727048cd6e9f84746f6a19f0744cede6f0eb7db5c5991a"
+  "txt_raw_sha256": "0609ade040fd8c3db2727048cd6e9f84746f6a19f0744cede6f0eb7db5c5991a",
+  "npz": "mirap-s-matpes-r2scan.npz",
+  "npz_bytes": 1326674,
+  "npz_sha256": "35a4586d75d90c421ff3bd4925243ff262b8ac24858b9b9edc373b27dee09914",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-m-matpes-r2scan.pt",
@@ -307,7 +383,11 @@
   "txt_bytes": 9428736,
   "txt_sha256": "7ba789494dc57923093d720a4de50cadc07d66b06952e8f52947a81af7b75ad7",
   "txt_raw_bytes": 74109893,
-  "txt_raw_sha256": "ce06efb134cdaec9e4d670b01296fa53ecd825dab093321feb1e6c527d9ba112"
+  "txt_raw_sha256": "ce06efb134cdaec9e4d670b01296fa53ecd825dab093321feb1e6c527d9ba112",
+  "npz": "mirap-m-matpes-r2scan.npz",
+  "npz_bytes": 5944278,
+  "npz_sha256": "a956068fc582c861852407e5fb4bd98c5fb8a092757b4c3933dcce68b8eeca36",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-l-matpes-r2scan.pt",
@@ -322,7 +402,11 @@
   "txt_bytes": 30210556,
   "txt_sha256": "25b1b84960940ebdfeccd3db54379847437f575a7f7d40657a1d461449d490d3",
   "txt_raw_bytes": 152300057,
-  "txt_raw_sha256": "46731ed7f3b83c027bb4006a8f71b2930814d5fef11c6958522455da1564ab2a"
+  "txt_raw_sha256": "46731ed7f3b83c027bb4006a8f71b2930814d5fef11c6958522455da1564ab2a",
+  "npz": "mirap-l-matpes-r2scan.npz",
+  "npz_bytes": 20166934,
+  "npz_sha256": "95e40334668f5e68d719d6d6075a8e32229a8f2f4f48bb992157cda6c6242ae9",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-xl-matpes-r2scan.pt",
@@ -337,7 +421,11 @@
   "txt_bytes": 49932388,
   "txt_sha256": "20026b44069a7c9c0c4d448e39a2c6bcb0ef04d932f763346b60e64ce09098e8",
   "txt_raw_bytes": 322312873,
-  "txt_raw_sha256": "1e81ffc35f8a64e6f5f2898736997b285b17af84ec48107e1067f459d2420f3e"
+  "txt_raw_sha256": "1e81ffc35f8a64e6f5f2898736997b285b17af84ec48107e1067f459d2420f3e",
+  "npz": "mirap-xl-matpes-r2scan.npz",
+  "npz_bytes": 33759624,
+  "npz_sha256": "b5825646d12e01cf8e271e873550d4e90a238240616a8a67deec6951277b8fd2",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-x-matpes-r2scan.pt",
@@ -347,7 +435,13 @@
   "elements": 89,
   "composition_experts": 8,
   "bytes": 26874303,
-  "sha256": "850ab6dc9a41aab5d4fe08ab600a964e25390a2709b775f2b4c371455f0c6cde"
+  "sha256": "850ab6dc9a41aab5d4fe08ab600a964e25390a2709b775f2b4c371455f0c6cde",
+  "txt": "mirap-x-matpes-r2scan.txt.xz",
+  "txt_bytes": 49847548,
+  "txt_sha256": "dc6aa7ca9ff1947d1ac3a9f530ef9bcb6c3f7bf5b997dd6099dd286636efbd03",
+  "txt_raw_bytes": 296709303,
+  "txt_raw_sha256": "9ae0840dadeec2876b0b88cb0255c53130f88e341dc637ef222e5df727f8be05",
+  "txt_release": "v1.1"
  },
  {
   "file": "mirap-s-spice.pt",
@@ -417,7 +511,13 @@
   "elements": 10,
   "composition_experts": 8,
   "bytes": 26422983,
-  "sha256": "99e2e8179b0fb60a3983e60f0c2b8f081b02437f22dd16a20b655018fedbab16"
+  "sha256": "99e2e8179b0fb60a3983e60f0c2b8f081b02437f22dd16a20b655018fedbab16",
+  "txt": "mirap-x-spice.txt.xz",
+  "txt_bytes": 45963036,
+  "txt_sha256": "4202138819d6e1760bf0dfdf92a691bef98e2ddd8386145214870428205eb769",
+  "txt_raw_bytes": 153905976,
+  "txt_raw_sha256": "116cf87cc200f8682945e352298acae5cc211fc3800112a040fd6e5a35a33fda",
+  "txt_release": "v1.1"
  },
  {
   "file": "mirap-m-spice2.pt",
@@ -462,7 +562,11 @@
   "txt_bytes": 253716,
   "txt_sha256": "4ce9072b92c3d1f3b2c2c4625f27fae16dda30123ac263b874bdb277ccab82cb",
   "txt_raw_bytes": 1695186,
-  "txt_raw_sha256": "350dc7c025cdf6bf72e9cab3e89c272784b200e1b75933dc06de92878158b2ef"
+  "txt_raw_sha256": "350dc7c025cdf6bf72e9cab3e89c272784b200e1b75933dc06de92878158b2ef",
+  "npz": "mirap-s-unep16.npz",
+  "npz_bytes": 183898,
+  "npz_sha256": "5d3ae9800f7d7817b45cfef5cd4bd88a6a97d70495a8af1a5f561d17f848b8ef",
+  "npz_release": "v1.1"
  },
  {
   "file": "mirap-m-unep16.pt",
@@ -477,6 +581,10 @@
   "txt_bytes": 1122180,
   "txt_sha256": "16e449c3669c21f94ae3883645e5acaaeda04d5148f043427d2425fd2049f0d8",
   "txt_raw_bytes": 4710426,
-  "txt_raw_sha256": "0b4345b3ccdf0c42407c8ce97e7165f1637e714ec5898faab63e71497d621442"
+  "txt_raw_sha256": "0b4345b3ccdf0c42407c8ce97e7165f1637e714ec5898faab63e71497d621442",
+  "npz": "mirap-m-unep16.npz",
+  "npz_bytes": 774454,
+  "npz_sha256": "6ffb253a67897b02f58c2271262749f78fb4ca35132553993bb9360a72815854",
+  "npz_release": "v1.1"
  }
 ]
